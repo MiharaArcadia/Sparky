@@ -81,5 +81,6 @@ flutter:
 
   assets:
     - assets/branding/
+    - assets/Arcadia_Apps_transparent.png
 
   # DM Sans is loaded via google_fonts at runtime; no bundled font files needed.
